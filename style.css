@@ -9,3 +9,17 @@ header {
 }
 background-color: #1F2937;
 } 
+.hero {
+    display: flex;
+    justify-content: space-between;
+background-color: #1F2937;
+
+.hero button {
+    background-color: #3882F6;
+    color: white;
+    padding: 8000px 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+} 
